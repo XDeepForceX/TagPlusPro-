@@ -1,0 +1,17 @@
+{
+  "key.category.tagplus.main": "TagPlus HD",
+  "key.tagplus.settings": "Open TagPlus Settings",
+  "screen.tagplus.title": "TagPlus HD Settings",
+  "option.tagplus.hd_nametag": "HD Nametag Plate",
+  "option.tagplus.health_ping": "Health & Ping Icons",
+  "option.tagplus.effect": "Nametag 3D Effect",
+  "option.tagplus.pet": "3D Shoulder Pet",
+  "option.tagplus.armor_cracks": "10-Stage Armor Cracks",
+  "option.tagplus.linear_filter": "Bilinear + Mipmap Filtering",
+  "effect.tagplus.none": "None",
+  "effect.tagplus.fire": "Fire",
+  "effect.tagplus.water": "Water",
+  "effect.tagplus.soul_fire": "Soul Fire",
+  "effect.tagplus.lightning": "Lightning",
+  "effect.tagplus.magic": "Magic Aura"
+}

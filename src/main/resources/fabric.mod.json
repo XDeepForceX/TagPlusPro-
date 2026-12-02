@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "id": "tagplus",
+  "version": "${version}",
+  "name": "TagPlus HD",
+  "description": "High-definition realistic overhead nametags, 3D nametag effects, 13 HD shoulder pets, and 10-stage armor durability cracks for Fabric 1.21.11.",
+  "authors": [
+    "TagPlus"
+  ],
+  "contact": {},
+  "license": "MIT",
+  "icon": "assets/tagplus/textures/hud/heart_full.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.tagplus.TagPlusClient"
+    ]
+  },
+  "mixins": [
+    "tagplus.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.18.4",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
